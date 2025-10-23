@@ -1,0 +1,21 @@
+{
+  "name": "async-dashboard",
+  "version": "1.0.0",
+  "description": "Async Weather & News Dashboard",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "callback": "npm run build && node dist/callbackVersion.js",
+    "promise": "npm run build && node dist/promiseVersion.js",
+    "async": "npm run build && node dist/asyncAwaitVersion.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^24.9.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
